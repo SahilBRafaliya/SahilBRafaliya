@@ -1,211 +1,381 @@
+<div align="center">
+
 # Sahil Rafaliya
 
-<p align="center">
-  <img src="https://sahilrafaliya.netlify.app/_next/image?url=%2Fillustrations%2Fhero.png&w=3840&q=75" alt="Sahil Rafaliya" width="450">
-</p>
+### Founder • AI Engineer • Data Scientist
 
-<h3 align="center">Founder • AI Engineer • Data Scientist</h3>
+**Building intelligent companies where Artificial Intelligence meets education, enterprise software, and climate innovation.**
+
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-000000?style=for-the-badge)](https://sahilrafaliya.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sahilrafaliya)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SahilBRafaliya)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sahil.b.rafaliya@gmail.com)
+
+</div>
 
 <p align="center">
-  Building intelligent companies where <strong>Artificial Intelligence</strong> meets
-  education, enterprise software, and climate innovation.
-</p>
-
-<p align="center">
-  <a href="https://sahilrafaliya.netlify.app/">Portfolio</a> •
-  <a href="https://linkedin.com/in/sahilrafaliya">LinkedIn</a> •
-  <a href="https://github.com/SahilBRafaliya">GitHub</a> •
-  <a href="mailto:sahil.b.rafaliya@gmail.com">Email</a>
+  <img src="https://sahilrafaliya.netlify.app/_next/image?url=%2Fillustrations%2Fhero.png&w=3840&q=75" alt="Sahil Rafaliya" width="500">
 </p>
 
 ---
 
 ## 👋 About Me
 
-I am a founder, AI engineer, and data scientist focused on turning research and emerging AI technologies into practical products and businesses.
+I am a **Founder, AI Engineer, and Data Scientist** focused on turning research and emerging AI technologies into practical products and businesses.
 
-My background combines **Statistics, Data Science, Machine Learning, Computer Vision, Generative AI, cloud software, analytics, and climate technology**.
+My work combines:
 
-I currently build across three ventures:
+`Statistics` · `Data Science` · `Machine Learning` · `Computer Vision` · `Generative AI` · `Cloud Software` · `Business Intelligence` · `Climate AI`
 
-- **TarkAI EdTech** — AI education, mentorship, and industry-focused learning
-- **Foritus Solutions** — Enterprise AI, automation, cloud software, and business intelligence
-- **Carboventis Pvt Ltd** — AI, climate resilience, remote sensing, and green technology
+I currently build across three ventures focused on **education, enterprise software, and planetary sustainability**.
 
 ---
 
-## 🏢 My Companies
+## 🚀 My Ventures
 
-### <img src="https://sahilrafaliya.netlify.app/_next/image?url=%2Flogos%2Ftarkai.jpg&w=256&q=75" alt="TarkAI EdTech" width="45"> TarkAI EdTech
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 🟣 TarkAI EdTech
 
 **AI Education & Mentorship**
 
-TarkAI EdTech focuses on practical, industry-oriented AI education through hands-on learning, mentorship, workshops, and real-world projects.
+Practical, industry-focused AI education through hands-on learning, mentorship, workshops, and real-world projects.
 
-- 🌐 [Official Website](https://tarkaiedtech.com/)
+**Focus**
 
----
+`AI Education` `Mentorship` `Workshops`
 
-### <img src="https://sahilrafaliya.netlify.app/_next/image?url=%2Flogos%2Fforitus.png&w=256&q=75" alt="Foritus Solutions" width="45"> Foritus Solutions
+<br>
+
+<a href="https://tarkaiedtech.com/"><b>→ tarkaiedtech.com</b></a>
+
+</td>
+
+<td width="33%" valign="top">
+
+### 🔵 Foritus Solutions
 
 **Enterprise AI & Cloud Software**
 
-Foritus Solutions builds intelligent software for real business problems, including AI automation, computer vision, analytics dashboards, and scalable cloud applications.
+Intelligent software for real business problems, including AI automation, computer vision, analytics, and scalable cloud applications.
 
-- 🌐 [Official Website](https://foritussolutions.com/)
----
+**Focus**
 
-### 🌍 Carboventis Pvt Ltd
+`AI` `Automation` `Cloud` `Analytics`
+
+<br>
+
+<a href="https://foritussolutions.com/"><b>→ foritussolutions.com</b></a>
+
+</td>
+
+<td width="33%" valign="top">
+
+### 🟢 Carboventis
 
 **AI & Climate Innovation**
 
-Carboventis combines artificial intelligence, satellite remote sensing, spatial hydrology, and predictive analytics to work on climate resilience and green technology.
+Combining AI, satellite remote sensing, spatial hydrology, and predictive analytics for climate resilience and green technology.
 
-- 🌐 [Portfolio](https://sahilrafaliya.netlify.app/#carboventis)
+**Focus**
 
+`Climate AI` `Remote Sensing` `Green Tech`
 
+<br>
 
-## 🎓 Education & Academic Achievements
+<a href="https://sahilrafaliya.netlify.app/#carboventis"><b>→ View portfolio</b></a>
 
-### BSc Statistics — 2020–2023
+</td>
+</tr>
+</table>
+
+---
+
+## 🎓 Education & Achievements
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+### 🥇 BSc Statistics
+
+**2020 – 2023**
+
 **Gold Medalist**
 
-Built a rigorous foundation in statistics, probability, mathematics, and quantitative analysis.
+Statistics · Probability · Mathematics · Quantitative Analysis
 
-### IIT JAM (MS)
+</td>
+<td align="center" width="33%">
+
+### 🏆 IIT JAM (MS)
+
+**2023**
+
 **AIR Rank 160**
 
-Qualified the national examination and secured an All India Rank of 160.
+National examination · All India Rank 160
 
-### MSc Data Science — IIIT Lucknow — 2024–2026
+</td>
+<td align="center" width="33%">
 
-Advanced focus on:
+### 🎓 MSc Data Science
 
-- Deep Learning
-- Computer Vision
-- Natural Language Processing
-- Machine Learning
-- Climate Data Analytics
-- Remote Sensing
+**2024 – 2026**
 
+**IIIT Lucknow**
 
+Deep Learning · CV · NLP · ML · Climate Analytics
+
+</td>
+</tr>
+</table>
 ---
 
 ## 🧠 Technical Expertise
 
-| Area | Technologies |
-|---|---|
-| **AI & ML** | Python, PyTorch, Scikit-Learn, Deep Learning |
-| **Computer Vision** | OpenCV, VGG16, Image Classification |
-| **Generative AI** | LLMs, Transformers, RAG, FAISS |
-| **Data & Analytics** | SQL Server, Power BI, Statistics |
-| **Time Series** | SARIMA, LSTM, Forecasting |
-| **Software** | FastAPI, REST APIs, React, Next.js |
-| **Cloud & DevOps** | Docker, Microservices, Container Orchestration |
-| **Climate AI** | Google Earth Engine, Remote Sensing, Spatial Hydrology |
+<table>
+<tr>
+<td width="25%" valign="top">
+
+**🤖 AI & ML**
+
+Python  
+PyTorch  
+Scikit-Learn  
+Deep Learning
+
+</td>
+<td width="25%" valign="top">
+
+**👁️ Computer Vision**
+
+OpenCV  
+VGG16  
+Image Classification  
+Transfer Learning
+
+</td>
+<td width="25%" valign="top">
+
+**✨ Generative AI**
+
+LLMs  
+Transformers  
+RAG  
+FAISS
+
+</td>
+<td width="25%" valign="top">
+
+**📊 Data & Analytics**
+
+SQL Server  
+Power BI  
+Statistics  
+Forecasting
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**⚙️ Software**
+
+FastAPI  
+REST APIs  
+React  
+Next.js
+
+</td>
+<td valign="top">
+
+**☁️ Cloud & DevOps**
+
+Docker  
+Microservices  
+Container Orchestration
+
+</td>
+<td valign="top">
+
+**📈 Time Series**
+
+SARIMA  
+LSTM  
+Time-Series Forecasting
+
+</td>
+<td valign="top">
+
+**🌍 Climate AI**
+
+Google Earth Engine  
+Remote Sensing  
+Spatial Hydrology
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🔬 Selected Projects
+## 🔬 Featured Projects
 
-### 1. Trust Carbon Platform
-Environmental verification platform using machine learning and satellite imagery for carbon-offset validation.
+<table>
+<tr>
+<td width="33%" valign="top">
 
-**Focus:** Climate AI • Remote Sensing
+### 🌍 Trust Carbon Platform
 
-### 2. Code Generation LLM — INAI
+ML + satellite imagery platform for environmental verification and carbon-offset validation.
+
+**Climate AI · Remote Sensing**
+
+</td>
+<td width="33%" valign="top">
+
+### 🧠 Code Generation LLM — INAI
+
 Custom decoder-only transformer built from scratch in PyTorch with RAG integration.
 
-**Focus:** Generative AI • LLMs • Transformers
+**LLM · Transformers · RAG**
 
-### 3. Walmart Sales Forecasting
-Time-series forecasting for **45 Walmart stores** using SARIMA models and regression analysis.
+</td>
+<td width="33%" valign="top">
 
-**Focus:** Time Series • Forecasting • Retail Analytics
+### 📈 Walmart Sales Forecasting
 
-### 4. AI Flood Prediction & Risk Mapping
-Spatio-temporal machine learning system for early-warning flood prediction and spatial risk mapping.
+Time-series forecasting for **45 Walmart stores** using SARIMA and regression analysis.
 
-**Focus:** Climate Data • Hydrology • Machine Learning
+**Time Series · Retail Analytics**
 
-### 5. Severe Weather Lightning Pipeline
-Real-time lightning-strike data collection and storage pipeline designed for early-warning systems.
+</td>
+</tr>
 
-**Focus:** Signal Processing • Climate AI • Data Engineering
+<tr>
+<td valign="top">
 
-### 6. AQI Prediction & Time-Series System
+### 🌊 AI Flood Prediction
+
+Spatio-temporal ML for early-warning flood prediction and spatial risk mapping.
+
+**Hydrology · Climate Data · ML**
+
+</td>
+<td valign="top">
+
+### ⚡ Lightning Pipeline
+
+Real-time lightning-strike data collection and storage pipeline for early-warning systems.
+
+**Signal Processing · Data Engineering**
+
+</td>
+<td valign="top">
+
+### 🌫️ AQI Prediction System
+
 Air-quality forecasting using SARIMA and LSTM neural networks.
 
-**Focus:** Time Series • Deep Learning • Environmental Analytics
+**Time Series · Deep Learning**
 
-### 7. Medical Tumor Detection Suite
-Medical image classification using VGG16 transfer learning combined with Random Forest.
+</td>
+</tr>
 
-**Focus:** Computer Vision • Healthcare AI
+<tr>
+<td valign="top">
 
-### 8. Netflix Recommendation Engine
-Hybrid recommendation system combining content-based TF-IDF with SVD matrix factorization.
+### 🩺 Medical Tumor Detection
 
-**Focus:** Recommender Systems • NLP • Machine Learning
+Medical image classification using VGG16 transfer learning with Random Forest.
 
-### 9. Retail Customer Segmentation
-Customer segmentation using RFM analysis and K-Means clustering.
+**Computer Vision · Healthcare AI**
 
-**Focus:** Unsupervised Learning • Customer Analytics
+</td>
+<td valign="top">
+
+### 🎬 Netflix Recommendation Engine
+
+Hybrid recommendation system using TF-IDF and SVD matrix factorization.
+
+**NLP · Recommender Systems**
+
+</td>
+<td valign="top">
+
+### 👥 Retail Customer Segmentation
+
+RFM-based customer segmentation using K-Means clustering.
+
+**Unsupervised ML · Analytics**
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 📊 Impact
+## 📊 Impact at a Glance
 
-| Metric | Achievement |
-|---|---:|
-| Companies Founded | **3** |
-| Projects Delivered | **15+** |
-| Students Mentored | **100+** |
-| Workshops & Bootcamps | **10+** |
-| Years Building AI | **4+** |
+<div align="center">
+
+| **3** | **15+** | **100+** | **10+** | **4+** |
+|:---:|:---:|:---:|:---:|:---:|
+| Companies Founded | Projects Delivered | Students Mentored | Workshops & Bootcamps | Years Building AI |
+
+</div>
 
 ---
 
 ## 🛣️ Journey
 
-**2020–2023** → BSc Statistics • Gold Medalist
+```text
+2020 – 2023    BSc Statistics
+               └─ Gold Medalist
 
-**2023** → IIT JAM (MS) • AIR 160
+2023           IIT JAM (MS)
+               └─ AIR 160
 
-**2024–2026** → MSc Data Science • IIIT Lucknow
+2024 – 2026    MSc Data Science — IIIT Lucknow
+               └─ Deep Learning, CV, NLP & Climate Analytics
 
-**January 2026** → Founded **TarkAI EdTech**
+Jan 2026       Founded TarkAI EdTech
+               └─ Practical AI Education
 
-**January 2026** → Founded **Foritus Solutions**
+Jan 2026       Founded Foritus Solutions
+               └─ Enterprise AI & Software
 
-**February 2026** → Co-founded **Carboventis Pvt Ltd**
+Feb 2026       Co-founded Carboventis Pvt Ltd
+               └─ AI & Climate Innovation
+```
 
 ---
 
 ## 🌱 AI for Real-World Impact
 
 <p align="center">
-  <img src="https://sahilrafaliya.netlify.app/_next/image?url=%2Fillustrations%2Fbeginning.png&w=3840&q=75" alt="Sahil - Statistics to Data Science" width="300">
+  <img src="https://sahilrafaliya.netlify.app/_next/image?url=%2Fillustrations%2Fbeginning.png&w=3840&q=75" alt="Statistics to Data Science" width="330">
 </p>
 
-I am particularly interested in building systems where AI creates measurable value:
+I am particularly interested in building systems where AI creates measurable real-world value:
 
-- AI-powered education platforms
-- Enterprise automation
-- Custom AI software
-- Computer vision systems
-- Generative AI & LLM applications
-- Data and business intelligence platforms
-- Climate and environmental intelligence
-- Remote sensing and geospatial AI
+- 🎓 AI-powered education
+- 🏢 Enterprise automation
+- 👁️ Computer vision systems
+- ✨ Generative AI & LLM applications
+- 📊 Business intelligence platforms
+- 🌍 Climate and environmental intelligence
+- 🛰️ Remote sensing & geospatial AI
 
 ---
 
 ## 🎯 Vision
 
 <p align="center">
-  <img src="https://sahilrafaliya.netlify.app/_next/image?url=%2Fillustrations%2Fvision.png&w=3840&q=75" alt="Sahil Rafaliya - Vision" width="400">
+  <img src="https://sahilrafaliya.netlify.app/_next/image?url=%2Fillustrations%2Fvision.png&w=3840&q=75" alt="Sahil Rafaliya Vision" width="420">
 </p>
 
 > **Technology should feel invisible, elegant, and deeply aligned with human progress.**
@@ -214,30 +384,27 @@ My goal is to build technology that expands human capability — making educatio
 
 ---
 
-## 🤝 Let's Connect
+## 🤝 Let's Build Something Meaningful
 
-I am open to conversations around **AI, startups, education, enterprise software, research, climate technology, and collaborations**.
+Open to conversations around **AI, startups, education, enterprise software, research, climate technology, and collaborations**.
 
-| Platform | Link |
-|---|---|
-| 🌐 Portfolio | [sahilrafaliya.netlify.app](https://sahilrafaliya.netlify.app/) |
-| 💼 LinkedIn | [linkedin.com/in/sahilrafaliya](https://linkedin.com/in/sahilrafaliya) |
-| 💻 GitHub | [github.com/SahilBRafaliya](https://github.com/SahilBRafaliya) |
-| 📧 Email | [sahil.b.rafaliya@gmail.com](mailto:sahil.b.rafaliya@gmail.com) |
-| 🏢 TarkAI EdTech | [tarkaiedtech.com](https://tarkaiedtech.com/) |
-| 🏢 Foritus Solutions | [foritussolutions.com](https://foritussolutions.com/) |
-| 🌍 Carboventis | [Portfolio](https://sahilrafaliya.netlify.app/#carboventis) |
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-sahilrafaliya.netlify.app-111827?style=for-the-badge)](https://sahilrafaliya.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sahil_Rafaliya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sahilrafaliya)
+[![GitHub](https://img.shields.io/badge/GitHub-SahilBRafaliya-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SahilBRafaliya)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sahil.b.rafaliya@gmail.com)
+
+<br>
+
+**TarkAI EdTech:** [tarkaiedtech.com](https://tarkaiedtech.com/)  
+**Foritus Solutions:** [foritussolutions.com](https://foritussolutions.com/)  
+**Carboventis:** [Portfolio](https://sahilrafaliya.netlify.app/#carboventis)
+
+</div>
 
 ---
 
 <p align="center">
-  <img src="https://sahilrafaliya.netlify.app/_next/image?url=%2Fillustrations%2Fcontact.png&w=3840&q=75" alt="Sahil Rafaliya" width="400">
-</p>
-
-<p align="center">
-  <strong>Let's build something meaningful together.</strong>
-</p>
-
-<p align="center">
-  © 2026 Sahil Rafaliya
+  <sub>© 2026 Sahil Rafaliya · Founder • AI Engineer • Data Scientist</sub>
 </p>
